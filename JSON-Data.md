@@ -26,7 +26,9 @@ Weather data of a specified city:
       "visibility": "10 km",
       "pressure": "1026 mb",
       "wind": "N 14kmph",
-      "uvIndex": "1 (Low)"
+      "uvIndex": "1 (Low)",
+      "aqi": 134,
+      "aqiLevel": 5
     },
     "daily": [{
       "date": "17",
