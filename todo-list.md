@@ -1,0 +1,1 @@
+1. More friendly offline.html
